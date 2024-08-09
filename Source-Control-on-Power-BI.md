@@ -1,4 +1,4 @@
-#  <p align="center"> **Source Control on Power BI** </p>
+#  <p align="center"> **Enabling Source Control on Power BI** </p>
 
 ***
 
